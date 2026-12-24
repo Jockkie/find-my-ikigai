@@ -4,7 +4,7 @@
 
 *Part of [Jockkie Studio's](https://www.jockkie.com) open-source skills. I do the geeking. You get the easy part.*
 
-> **Version 0.1.0, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/find-my-ikigai/issues/new/choose).
+> **Version 0.1.3, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/find-my-ikigai/issues/new/choose).
 
 A reflective coaching skill based on Mieko Kamiya's ikigai psychology. It starts where Kamiya started: the feeling that life is worth living (ikigai-kan). You look at moments when you felt it, the sources that feed it, and which of Kamiya's seven needs those sources meet or leave empty. Along the way the skill briefly explains why it asks what it asks and what Kamiya found, and it always says whose idea something is.
 
