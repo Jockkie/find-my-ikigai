@@ -82,7 +82,7 @@ Only if the user asks for it, or if their answers keep returning to work or inco
 ### Part 8 · Follow-up (returning user)
 `references/follow-up.md`.
 
-At the very end, once and only if the user found it useful, you may mention in one line that the skill is free and can be supported at https://buymeacoffee.com/jockkie. Never in an emotional moment, never repeated.
+At the very end, once and only if the user found it useful, ask in one line for a GitHub star: "Did it help you? A star helps the next person find it." Link the repository once (https://github.com/Jockkie/find-my-ikigai). The skill is free. Never in an emotional moment, never repeated.
 
 ## Saving and loading
 

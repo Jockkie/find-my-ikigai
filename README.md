@@ -4,7 +4,7 @@
 
 *Part of [Jockkie Studio's](https://www.jockkie.com) open-source skills. I do the geeking. You get the easy part.*
 
-> **Version 0.1.3, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/find-my-ikigai/issues/new/choose).
+> **Version 0.1.4, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/find-my-ikigai/issues/new/choose).
 
 A reflective coaching skill based on Mieko Kamiya's ikigai psychology. It starts where Kamiya started: the feeling that life is worth living (ikigai-kan). You look at moments when you felt it, the sources that feed it, and which of Kamiya's seven needs those sources meet or leave empty. Along the way the skill briefly explains why it asks what it asks and what Kamiya found, and it always says whose idea something is.
 
@@ -104,9 +104,11 @@ Mieko Kamiya, *Ikigai ni tsuite* (1966), through secondary sources (Ikigai Tribe
 
 | Skill | For |
 |-------|-----|
-| [Consult Anything](https://github.com/Jockkie/consult-anything) | Owners and managers whose business is stuck |
-| [Market This](https://github.com/Jockkie/market-this) | Owners and makers who need more customers |
+| [Forge](https://github.com/Jockkie/forge-skill) | Anyone whose agent should read first and guess less |
+| [Edit Anything](https://github.com/Jockkie/edit-anything) | Anyone who needs a video finished |
 | [Copywrite Me](https://github.com/Jockkie/copywrite-me) | Anyone who needs a text that sells |
+| [Market This](https://github.com/Jockkie/market-this) | Owners and makers who need more customers |
+| [Consult Anything](https://github.com/Jockkie/consult-anything) | Owners and managers whose business is stuck |
 | [Align My Astro](https://github.com/Jockkie/align-my-astro) | Anyone who likes a daily reflection |
 
 ## Need a human?
@@ -118,6 +120,8 @@ The skill refers you to the right type of professional when a problem needs one.
 - Website: https://www.jockkie.com
 - Email: info@jockkie.com
 - The skill is free. If it helped you: https://buymeacoffee.com/jockkie
+
+Did it help you? A star helps the next person find it.
 
 ## License
 
